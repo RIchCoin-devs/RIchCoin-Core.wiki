@@ -42,13 +42,18 @@ Finally, open the folder your cpuminer files are stored in.
 Create a new file called `cpuminer.txt`.
 Put the following line in the file and save:
 
-`minerd -a <YOUR ALGO> -o http://127.0.0.1:20203 -u <YOUR WALLET_ADDRESS> -p c=XRI -t <NUMBER_OF_THREADS>`
+`cpuminer.exe -a <YOUR ALGO> -o http://127.0.0.1:20203 --userpass=<YOUR RPCUSER>:<YOUR RPC PASSWORD> -t <NUMBER_OF_THREADS>`
 
 If pool mining, it should be
 
-`minerd -a <YOUR ALGO> -o stratum+tcp://<YOUR POOL ADDRESS>:20203 -u <YOUR WALLET_ADDRESS> -p c=XRI -t <NUMBER_OF_THREADS>`
+`cpuminer.exe -a <YOUR ALGO> -o stratum+tcp://<YOUR POOL ADDRESS>:20203 --userpass=<YOUR RPCUSER>:<YOUR RPC PASSWORD> -t <NUMBER_OF_THREADS>`
 
 Rename the file to cpuminer.bat.
+Rename cpuminer-avx2.exe to cpuminer.exe.
+
+**Note**: For Intel Core CPUs before the 6th generation, you should rename cpuminer-aes-sse42.exe instead.
+
+**Note**: For Ryzen CPUs, you should rename cpuminer-avx2-sha.exe instead.
 
 **Note**: For groestl users, you'll have to specify `myriad-groestl` instead of `groestl`.
 
