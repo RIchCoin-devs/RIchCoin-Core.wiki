@@ -4,7 +4,7 @@ You'll be competing with GPUs and ASICs hundreds or thousands of time faster, bu
 Welcome to the CPU Mining Guide.
 
 ### Prequisites
-1. You'll need a computer with a A x86_64 architecture CPU with a minimum of SSE2 support (that works, preferably)
+1. You'll need a computer with a x86_64 architecture CPU with a minimum of SSE2 support (that works, preferably)
 2. You have to be running a 64-bit Windows installation. 
 
 ### cpuminer-opt
