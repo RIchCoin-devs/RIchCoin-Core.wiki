@@ -56,7 +56,7 @@ Rename the file to sgminer.bat.
 
 ### Mining
 Finally, open up your qt-wallet. Wait a couple seconds for the wallet to sync with the blockchain.
-And then, the magic happens. Click on your cpuminer.bat and you should start mining.
+And then, the magic happens. Click on your sgminer.bat and you should start mining.
 If the file prints errors, that means your wallet was not synced up, or your configuration was wrong.
 
 Have fun mining!
