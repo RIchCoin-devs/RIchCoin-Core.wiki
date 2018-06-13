@@ -46,7 +46,7 @@ Put the following line in the file and save:
 
 If pool mining, it should be
 
-`cpuminer.exe -a <YOUR ALGO> -o stratum+tcp://<YOUR POOL ADDRESS>:20203 --userpass=<YOUR RPCUSER>:<YOUR RPC PASSWORD> -t <NUMBER_OF_THREADS>`
+`cpuminer.exe -a <YOUR ALGO> -o stratum+tcp://<YOUR POOL ADDRESS>:<YOUR POOL PORT> --userpass=<YOUR RPCUSER>:<YOUR RPC PASSWORD> -t <NUMBER_OF_THREADS>`
 
 Rename the file to cpuminer.bat.
 Rename cpuminer-avx2.exe to cpuminer.exe.
