@@ -20,4 +20,4 @@ This is to increase usability of RIchCoin for day-to-day transactions with low a
 ### **How can I contribute to this project's development?**
 By simply using our currency, you are providing a huge help to us and strengthening the security of the RIchCoin network.
 
-However, we are also constantly looking for more developers to join us and help to develop this currency. If you think you are up for the task, feel free to email us to richcoin@gmail.com to join us!
+However, we are also constantly looking for more developers to join us and help to develop this currency. If you think you are up for the task, feel free to email us to richcoin.xri@gmail.com to join us!
