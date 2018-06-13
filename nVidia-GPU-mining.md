@@ -1,5 +1,5 @@
 # nVidia GPU Mining Guide
-## Pre-requisites
+### Pre-requisites
 This guide assumes two things:
 1. You have set up your qt-wallet and it works correctly
 2. You have an nVidia CUDA-compatible GPU in your computer (you can check the list of compatible GPUs here at [http://developer.nvidia.com/cuda-gpus](http://developer.nvidia.com/cuda-gpus))
