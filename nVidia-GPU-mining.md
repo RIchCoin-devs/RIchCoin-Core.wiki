@@ -24,6 +24,7 @@ port=21203
 daemon=1
 algo=groestl
 addnode=192.168.1.133```
+
 We're going to add `server=1`,`listen=1`,`rpcallowip=localhost` so the file looks like this:
 ```rpcuser=user
 rpcpassword=password
@@ -35,6 +36,7 @@ addnode=192.168.1.133
 server=1
 listen=1
 rpcallowip=localhost```
+
 Also, change the algo to the algorithm you wish to mine on. If you plan on pool mining, replace `localhost` with your pool address.
 
 Finally, open the folder your ccminer files are stored in.
