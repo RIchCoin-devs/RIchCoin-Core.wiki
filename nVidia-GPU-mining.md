@@ -17,16 +17,18 @@ Then, go to https://developer.nvidia.com/cuda-downloads? and download the latest
 Run the installer and install CUDA 9.2.
 After it's done, run the patch installer as well.
 Next, open up your configuration file, which should look something like this:
-`rpcuser=user
+
+``rpcuser=user
 rpcpassword=password
 rpcport=20203
 port=21203
 daemon=1
 algo=groestl
-addnode=192.168.1.133`
+addnode=192.168.1.133``
 
 We're going to add `server=1`,`listen=1`,`rpcallowip=localhost` so the file looks like this:
-`rpcuser=user
+
+``rpcuser=user
 rpcpassword=password
 rpcport=20203
 port=21203
@@ -35,16 +37,20 @@ algo=groestl
 addnode=192.168.1.133
 server=1
 listen=1
-rpcallowip=localhost`
+rpcallowip=localhost``
 
 Also, change the algo to the algorithm you wish to mine on. If you plan on pool mining, replace `localhost` with your pool address.
 
 Finally, open the folder your ccminer files are stored in.
 Create a new file called `ccminer.txt`.
 Put the following line in the file and save:
+
 `ccminer.exe -a <YOUR ALGO> --userpass=<YOUR RPCUSER>:<YOUR RPCPASSWORD> -o http://127.0.0.1:20203`
+
 If pool mining, it should be
+
 `ccminer.exe -a <YOUR ALGO> --userpass=<YOUR RPCUSER>:<YOUR RPCPASSWORD> -o http://<YOUR POOL ADDRESS>:20203`
+
 Rename the file to ccminer.bat.
 If using the x64 build, rename the ccminer-x64.exe to ccminer.exe.
 
