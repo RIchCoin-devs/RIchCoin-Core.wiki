@@ -56,8 +56,8 @@ Rename the file to cpuminer.bat.
 
 ### Mining
 Finally, open up your qt-wallet. Wait a couple seconds for the wallet to sync with the blockchain.
-And then, the magic happens. Click on your ccminer.bat and you should start mining.
-If the file prints error, that means your wallet was not synced up, or your configuration was wrong.
+And then, the magic happens. Click on your cpuminer.bat and you should start mining.
+If the file prints errors, that means your wallet was not synced up, or your configuration was wrong.
 
 Have fun mining!
 
