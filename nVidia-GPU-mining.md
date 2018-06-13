@@ -18,26 +18,26 @@ Run the installer and install CUDA 9.2.
 After it's done, run the patch installer as well.
 Next, open up your configuration file, which should look something like this:
 
-``rpcuser=user
-rpcpassword=password
-rpcport=20203
-port=21203
-daemon=1
-algo=groestl
-addnode=192.168.1.133``
+`rpcuser=user`
+`rpcpassword=password`
+`rpcport=20203`
+`port=21203`
+`daemon=1`
+`algo=groestl`
+`addnode=192.168.1.133`
 
-We're going to add `server=1`,`listen=1`,`rpcallowip=localhost` so the file looks like this:
+We're going to add `server=1`, `listen=1`, `rpcallowip=localhost` so the file looks like this:
 
-``rpcuser=user
-rpcpassword=password
-rpcport=20203
-port=21203
-daemon=1
-algo=groestl
-addnode=192.168.1.133
-server=1
-listen=1
-rpcallowip=localhost``
+`rpcuser=user`
+`rpcpassword=password`
+`rpcport=20203`
+`port=21203`
+`daemon=1`
+`algo=groestl`
+`addnode=192.168.1.133`
+`server=1`
+`listen=1`
+`rpcallowip=localhost`
 
 Also, change the algo to the algorithm you wish to mine on. If you plan on pool mining, replace `localhost` with your pool address.
 
