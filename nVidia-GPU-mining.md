@@ -40,7 +40,7 @@ We're going to add `server=1`, `listen=1`, `rpcallowip=localhost` so the file lo
 * `addnode=192.168.1.133`
 * `server=1`
 * `listen=1`
-`rpcallowip=localhost`
+* `rpcallowip=localhost`
 
 Also, change the algo to the algorithm you wish to mine on. If you plan on pool mining, replace `localhost` with your pool address.
 
@@ -63,7 +63,7 @@ If using the x64 build, rename the ccminer-x64.exe to ccminer.exe.
 ### Mining
 Finally, open up your qt-wallet. Wait a couple seconds for the wallet to sync with the blockchain.
 And then, the magic happens. Click on your ccminer.bat and you should start mining.
-If the file prints error, that means your wallet was not synced up, or your configuration was wrong.
+If the file prints errors, that means your wallet was not synced up, or your configuration was wrong.
 
 Have fun mining!
 
