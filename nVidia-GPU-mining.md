@@ -53,7 +53,7 @@ Put the following line in the file and save:
 
 If pool mining, it should be
 
-`ccminer.exe -a <YOUR ALGO> --userpass=<YOUR RPCUSER>:<YOUR RPCPASSWORD> -o stratum+tcp://<YOUR POOL ADDRESS>:20203`
+`ccminer.exe -a <YOUR ALGO> --userpass=<YOUR RPCUSER>:<YOUR RPCPASSWORD> -o stratum+tcp://<YOUR POOL ADDRESS>:<YOUR POOL PORT`
 
 Rename the file to ccminer.bat.
 If using the x64 build, rename the ccminer-x64.exe to ccminer.exe.
