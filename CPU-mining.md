@@ -33,7 +33,7 @@ We're going to add `server=1`, `listen=1`, `rpcallowip=localhost` so the file lo
 * `addnode=192.168.1.133`
 * `server=1`
 * `listen=1`
-`rpcallowip=localhost`
+* `rpcallowip=localhost`
 
 Also, change the algo to the algorithm you wish to mine on. If you plan on pool mining, replace `localhost` with your pool address.
 
@@ -51,6 +51,7 @@ If pool mining, it should be
 Rename the file to cpuminer.bat.
 
 **Note**: For groestl users, you'll have to specify `myriad-groestl` instead of `groestl`.
+
 **Note**: For lyra users, you'll have to specify `lyra2v2` instead of `lyra`.
 
 ### Mining
