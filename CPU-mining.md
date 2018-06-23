@@ -20,7 +20,6 @@ Next, open up your configuration file, which should look something like this:
 * `port=21203`
 * `daemon=1`
 * `algo=groestl`
-* `addnode=192.168.1.133`
 
 We're going to add `server=1`, `listen=1`, `rpcallowip=localhost` so the file looks like this:
 
@@ -30,7 +29,6 @@ We're going to add `server=1`, `listen=1`, `rpcallowip=localhost` so the file lo
 * `port=21203`
 * `daemon=1`
 * `algo=groestl`
-* `addnode=192.168.1.133`
 * `server=1`
 * `listen=1`
 * `rpcallowip=localhost`
