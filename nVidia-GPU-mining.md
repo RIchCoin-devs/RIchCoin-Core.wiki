@@ -55,8 +55,12 @@ If pool mining, it should be
 
 Rename the file to ccminer.bat.
 If using the x64 build, rename the ccminer-x64.exe to ccminer.exe.
+
 **Note**: For groestl users, you'll have to specify `myr-gr` instead of `groestl`.
+
 **Note**: For lyra users, you'll have to specify `lyra2v2` instead of `lyra`.
+
+**Note**: For blake users, you'll have to specify `blake2s` instead of `blake`.
 
 ### Mining
 Finally, open up your qt-wallet. Wait a couple seconds for the wallet to sync with the blockchain.
